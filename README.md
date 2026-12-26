@@ -12,6 +12,6 @@ I dati inseriti restano nel browser: nulla viene salvato o inviato.
 
 Non sostituisce il giudizio clinico: verificare Nota 13, schede tecniche e moduli vigenti.
 
-Librerie incluse: [pdf-lib](https://github.com/Hopding/pdf-lib) (licenza MIT), font Jost (SIL Open Font License).
+Librerie incluse: [pdf-lib](https://github.com/Hopding/pdf-lib) (licenza MIT); font Newsreader e IBM Plex (Google Fonts).
 
 Dott. Paolo Simonato, Medico di Medicina Generale, Padova
